@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7f3">
+  <meta name="description" content="A practical AI partner for small-business decisions, marketing, and growth.">
+  <title>AI Small Business Assistant</title>
+  <link rel="icon" href="/brand-logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/theme.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#" data-page="home"><img class="brand-logo" src="/brand-logo.svg" alt=""><span>bright<span class="brand-light">biz</span></span></a>
+      <div class="workspace-label">WORKSPACE</div>
+      <nav class="main-nav" aria-label="Main navigation">
+        <button class="nav-link active" data-page="home"><span>⌂</span> Overview</button>
+        <button class="nav-link" data-page="chat"><span>◉</span> AI assistant</button>
+        <button class="nav-link" data-page="growth"><span>↗</span> Growth planner</button>
+        <button class="nav-link" data-page="marketing"><span>◎</span> Marketing studio</button>
+        <button class="nav-link" data-page="sales"><span>▤</span> Sales coach</button>
+        <button class="nav-link" data-page="tools"><span>✦</span> AI toolkit</button>
+        <button class="nav-link" data-page="learning"><span>◈</span> Business learning</button>
+        <button class="nav-link" data-page="tips"><span>✦</span> Business tips</button>
+        <button class="nav-link" data-page="quiz"><span>◇</span> Business quiz</button>
+        <button class="nav-link" data-page="profile"><span>◌</span> Business profile</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="profile-mini"><span class="mini-avatar">B</span><div><strong id="sidebarBusiness">Your business</strong><small>Free workspace</small></div></div>
+        <button class="nav-link" data-page="dashboard"><span>▦</span> Dashboard</button>
+      </div>
+    </aside>
+    <main class="main-area">
+      <header class="topbar">
+        <button class="mobile-menu" id="menuToggle" aria-label="Open menu">☰</button>
+        <div class="breadcrumbs">Workspace <span>/</span> <strong id="pageCrumb">Overview</strong></div>
+        <div class="topbar-right"><span class="status-dot"></span><span id="aiStatus">Checking Groq…</span><button class="top-avatar" title="Business profile" data-page="profile">B</button></div>
+      </header>
+      <div id="app" class="page-content"></div>
+    </main>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="/quiz-engine.js" defer></script>
+  <script src="/app.js" defer></script>
+</body>
+</html>

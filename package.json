@@ -1,0 +1,17 @@
+{
+  "name": "ai-small-business-assistant",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A complete small-business coaching web application with a private AI backend.",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "node --watch backend/server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@huggingface/transformers": "^4.3.2"
+  }
+}
